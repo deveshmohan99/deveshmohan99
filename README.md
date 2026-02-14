@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on an AI based climate Risk, Crop yield & food security Analyzer.<br>🤝 I’m looking for help with climate data and resourses.<br>🌱 I’m currently learning.<br>⚡Open for projects and collaborative work.
+🔭 I’m currently working on an AI based climate Risk, Crop yield & food security Analyzer.<br>🤝 I’m looking for help with climate data and resourses.<br>🌱 I’m learning .<br>⚡Open for projects and collaborative work.
 
 
 ## 🌐 Socials:
